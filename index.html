@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TOEIC 910++</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="game-container">
+        <header>
+            <div class="logo">VOCAB <span class="highlight">RUSH</span></div>
+            <div class="header-right">
+                <button id="vocab-btn" class="icon-btn" title="단어장 열기">📖</button>
+                <div class="score-board">Score: <span id="score">0</span></div>
+                <button id="pause-btn" class="icon-btn">⏸</button>
+            </div>
+        </header>
+
+        <div id="game-section">
+            <div class="card">
+                <div class="progress-bar"><div id="timer-bar"></div></div>
+                
+                <div id="pause-overlay" class="hidden">
+                    <h2>GAME PAUSED</h2>
+                    <p>버튼을 눌러 다시 시작하세요</p>
+                </div>
+
+                <h1 id="word-display">Loading...</h1>
+                <div id="options-container" class="options-grid"></div>
+                <p id="result-msg"></p>
+            </div>
+            <button id="restart-btn" class="hidden">다시 시작하기</button>
+        </div>
+
+        <div id="vocab-section" class="hidden">
+            <div class="vocab-header">
+                <input type="text" id="search-input" placeholder="단어 검색 (Search)...">
+                <button id="close-vocab-btn">닫기 ✖</button>
+            </div>
+            <div id="vocab-list" class="vocab-list-container">
+                </div>
+        </div>
+
+    </div>
+    <script src="script.js"></script>
+</body>
+    <script src="script.js"></script>
+</body>
+</html>
